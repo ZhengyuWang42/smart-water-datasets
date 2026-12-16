@@ -1,0 +1,22 @@
+name: Suggest a dataset / 推荐数据集
+description: Propose a new data resource
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Dataset name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Original data URL or DOI
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Category, data provenance, variables, task, access, license, related paper
+      description: Mark unknown information explicitly.
+    validations:
+      required: true

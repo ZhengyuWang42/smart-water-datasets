@@ -1,0 +1,15 @@
+name: Report a broken link / 报告失效链接
+description: Report an unavailable or outdated resource
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Existing URL or dataset ID
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Issue and replacement URL if known
+    validations:
+      required: true
