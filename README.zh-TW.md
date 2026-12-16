@@ -161,9 +161,9 @@
 <a id="quick-start"></a>
 ## 按任務快速選資料
 
-| 任務 | 推薦起點 |
+| 任務 | 推薦資料集 |
 |---|---|
-| 聽音探漏 | [Acoustic Based Data Acquisition for Leak Detection](https://data.mendeley.com/datasets/hkn8mxcjyz/1), [Self-supervised acoustic leakage detection data](https://zenodo.org/records/18631450), [Leak Simulations in Experimental Testbed WDS](https://data.mendeley.com/datasets/tbrnp6vrnj/1) |
+| 聲學探漏 | [Acoustic Based Data Acquisition for Leak Detection](https://data.mendeley.com/datasets/hkn8mxcjyz/1), [Self-supervised acoustic leakage detection data](https://zenodo.org/records/18631450), [Leak Simulations in Experimental Testbed WDS](https://data.mendeley.com/datasets/tbrnp6vrnj/1) |
 | 壓力與DMA漏損 | [BattLeDIM / L-Town](https://zenodo.org/records/4017659), [LeakDB](https://zenodo.org/records/13985057), [Padua pressure monitoring](https://zenodo.org/records/10185234), [WDSEventDB](https://zenodo.org/records/17547955) |
 | 供水量預測 | [Battle of Water Demand Forecasting (BWDF)](https://github.com/WaterFutures/wf4bwdf), [Cross-Country Water Demand Forecasting](https://zenodo.org/records/21997262), [Hourly Water Demand of a Mixed District](https://zenodo.org/records/11045013) |
 | 泵組診斷 | [Water Pump Dataset for a Water Supply System](https://zenodo.org/records/13808085), [Motor Current and Vibration Monitoring for Centrifugal Pump Faults](https://research.utwente.nl/en/datasets/motor-current-and-vibration-monitoring-dataset-for-various-faults/), [Centrifugal Pump Multi-Fault Vibration Dataset](https://data.mendeley.com/datasets/63gjxpn7s6/2) |

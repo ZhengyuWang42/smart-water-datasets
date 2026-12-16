@@ -161,7 +161,7 @@ A curated list of publicly discoverable data resources for smart water utilities
 <a id="quick-start"></a>
 ## Task-based quick start
 
-| Task | Suggested starting points |
+| Task | Recommended datasets |
 |---|---|
 | acoustic leak detection | [Acoustic Based Data Acquisition for Leak Detection](https://data.mendeley.com/datasets/hkn8mxcjyz/1), [Self-supervised acoustic leakage detection data](https://zenodo.org/records/18631450), [Leak Simulations in Experimental Testbed WDS](https://data.mendeley.com/datasets/tbrnp6vrnj/1) |
 | pressure / DMA leakage | [BattLeDIM / L-Town](https://zenodo.org/records/4017659), [LeakDB](https://zenodo.org/records/13985057), [Padua pressure monitoring](https://zenodo.org/records/10185234), [WDSEventDB](https://zenodo.org/records/17547955) |
