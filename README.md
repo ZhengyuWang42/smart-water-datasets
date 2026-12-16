@@ -10,8 +10,6 @@ A curated list of publicly discoverable data resources for smart water utilities
 
 **Initial release: 2026-12-16 · 63 resources · 13 categories.**
 
-> Publicly accessible does not mean openly licensed. Provenance, access and licensing are independent. `check upstream` means license not confirmed. Sources were reviewed via web discovery; individual files were not downloaded or validated.
-
 ## Contents
 
 - [Hydraulic network models and simulation (5)](#network)
@@ -175,7 +173,7 @@ A curated list of publicly discoverable data resources for smart water utilities
 
 ## Usage and contribution
 
-Follow upstream data licenses and citation requirements. Use chronological or site/network-grouped splits to avoid overlapping windows and event leakage. Simulation performance does not establish field performance.
+Follow upstream data licenses and citation requirements.
 
 Contributions, corrections, and broken-link reports are welcome through issues or pull requests. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
